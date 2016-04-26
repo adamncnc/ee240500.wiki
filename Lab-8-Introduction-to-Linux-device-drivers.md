@@ -6,7 +6,7 @@
 ### Linux device driver
 * **Introduction**
 
-本實驗使用的source code debugger為GNU debugger，它是GNU 軟體系統中的標準除錯器（debugger），此外GDB也是個具有移攜性的除錯器，經過移攜需求的調修與重新編譯，如今許多的類UNIX作業系統上都可以使用GDB，而現有GDB所能支援除錯的程式語言有C、C++、Pascal、 Ada以及FORTRAN。只要採用的編譯器 來自 gnu，就可以拿 gdb 來除錯。我們若要對helloworld.c這個檔案除錯，使用指令gdb ./helloworld.c即可。
+Device Driver大致分為Block Device Driver和Character Device Driver兩類。而 Block Device Driver是 以 固 定 大 小 長 度 來 傳 送 轉 移 資 料；Character Device Driver是以不定長度的字元傳送資料。且所連接的Devices也有所不同，Block Device大致是可以隨機存取(Random Access)資料的設備，如硬碟機或光碟機；而Character Device剛好相反，依循先後順序存取資料的設備，如印表機、終端機等皆是。Linux提供一些Routines和Kernel使用的資料結構(Data Structure)於核心軟體(Kernel)裡面。
 * **Related parts of our lab**
 
 本次實驗將幫助我們了解Nitrogen6x上的driver，並作測試。
