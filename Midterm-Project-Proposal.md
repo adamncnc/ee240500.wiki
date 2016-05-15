@@ -13,11 +13,11 @@
 
  加裝麥克風、揚聲器等裝置，讓自走車操縱者能透過語音方式與鄰近自走車的人互動。（期末目標）
 
-* List of software or hardware components
+## List of software or hardware components
 
  Ubuntu系統電腦、Boe-Bot Robot、Nitrogen6x、三軸感應器、Camera。
 
-* Schematic or flow diagram of your system
+## Schematic or flow diagram of your system
 
  Client端使用者使用Ubuntu電腦，在網頁觀看即時影像，手持三軸感應器（透過usb連接Nitrogen6x）操縱Camera角度。
 
