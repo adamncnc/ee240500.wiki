@@ -17,10 +17,10 @@ ZigBee協定是由ZigBee聯盟制定的無線通信標準，該聯盟成立於20
 ### AT commands
 * **Introduction**
 
-。
+海斯命令集（Hayes command set；AT command set）原本是為了海斯智慧300數據機所開發的一種命令語言。這些命令集是由許多短的字串組成長的命令，用於代表撥號、掛號以及改變通訊參數的動作。大部分的數據機都跟隨海斯命令集所制定的規則。
 * **Related parts of our lab**
 
-。
+本次lab中對XBee模組下指令必須使用AT commands。
 * **Questions about the topic or our lab**
 
 暫時沒想到。
