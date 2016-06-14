@@ -8,9 +8,7 @@
 * Code
 
 ## 目標
-* Introduction
-
-  硬體。
+  在HTML網頁上顯示虛擬的遙控車，並以三軸加速器做為搖桿來控制其移動。
 
 ## 實作過程
 * Introduction
